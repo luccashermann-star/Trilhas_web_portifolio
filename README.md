@@ -1,8 +1,8 @@
 # Portfólio — Lucas Pinheiro
 
-Portfólio pessoal desenvolvido com HTML, CSS e JavaScript, com páginas de apresentação, trajetória, projetos e certificados.
+Portfólio pessoal desenvolvido em HTML, CSS e JavaScript. Contém as páginas de apresentação, trajetória, projetos e certificados.
 
-## Tecnologias
+## Linguagens Utilizadas
 - HTML5
 - CSS3
 - JavaScript
@@ -16,11 +16,3 @@ Portfólio pessoal desenvolvido com HTML, CSS e JavaScript, com páginas de apre
 - `css/styles.css`: estilos e layout responsivo.
 - `js/script.js`: menu mobile e ano automático.
 - `assets/foto-perfil.webp`: foto de perfil.
-
-## Executar localmente
-Abra `index.html` no navegador ou utilize a extensão Live Server no Visual Studio Code.
-
-## Antes de publicar
-- Atualize os links de cada projeto em `projetos.html` para apontar aos repositórios específicos.
-- Substitua o link do Google Drive em `certificados.html` pelo link compartilhável da pasta de certificados.
-- Se desejar, substitua o link genérico do LinkedIn na página inicial pelo seu perfil.
